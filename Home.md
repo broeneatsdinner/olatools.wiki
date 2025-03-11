@@ -30,7 +30,7 @@ ORACLE_SUPPORT_PRODUCT="Oracle Linux"
 ORACLE_SUPPORT_PRODUCT_VERSION=9.4
 ```
 
-With Redhat, we're not using apt update && apt install -y <...>
+With Redhat, we're not using apt update && apt install -y <package-name>
 Instead, we're using `dnf`, as in:  
 
 `sudo dnf install -y xdotool`
